@@ -1,0 +1,14 @@
+{
+  "name": "nervedeck-browser-companion",
+  "version": "1.0.1",
+  "private": true,
+  "description": "NerveDeck Browser Companion: the Chrome and Firefox extension the NerveDeck browser-plugin controls browsers through.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "package": "node scripts/build.mjs --zip"
+  }
+}
