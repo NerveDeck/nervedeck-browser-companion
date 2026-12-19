@@ -3,7 +3,7 @@
   "version": "1.0.1",
   "private": true,
   "description": "NerveDeck Browser Companion: the Chrome and Firefox extension the NerveDeck browser-plugin controls browsers through.",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": {

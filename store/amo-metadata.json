@@ -1,13 +1,13 @@
 {
   "version": {
-    "license": "MIT",
+    "license": "AGPL-3.0-only",
     "approval_notes": "Connects only to the NerveDeck desktop app over a WebSocket on 127.0.0.1 (no other network requests). Source is not minified or bundled; it is src/background.js in https://github.com/NerveDeck/nervedeck-browser-companion. To exercise it, install NerveDeck and its Browser Controls plugin."
   },
   "categories": ["tabs"],
   "summary": {
     "en-US": "Lets the NerveDeck dial and deck control this browser: tabs, windows, zoom, bookmarks and history, without keyboard shortcuts."
   },
-  "homepage": { "en-US": "https://nervedeck.harshalkudale.com" },
-  "support_email": { "en-US": "support@harshalkudale.com" },
+  "homepage": { "en-US": "https://github.com/NerveDeck/nervedeck" },
+  "support_url": { "en-US": "https://github.com/NerveDeck/nervedeck-browser-companion/issues" },
   "support_url": { "en-US": "https://github.com/NerveDeck/nervedeck-browser-companion/issues" }
 }
