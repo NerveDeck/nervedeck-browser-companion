@@ -30,10 +30,10 @@ jobs:
       version: ${{ steps.version.outputs.version }}
       publish: ${{ steps.tag.outputs.publish }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - id: version
         run: echo "version=$(node -p 'require("./package.json").version')" >> "$GITHUB_OUTPUT"
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: nervedeck-browser-companion
           path: dist
@@ -82,7 +82,7 @@ jobs:
           else
             echo "::warning::Chrome Web Store skipped: set CWS_SERVICE_ACCOUNT_KEY, CWS_PUBLISHER_ID and CWS_EXTENSION_ID"
           fi
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         if: steps.setup.outputs.ready
         with:
           name: nervedeck-browser-companion
@@ -141,13 +141,13 @@ jobs:
           else
             echo "::warning::addons.mozilla.org skipped: set AMO_JWT_ISSUER and AMO_JWT_SECRET"
           fi
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         if: steps.setup.outputs.ready
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: steps.setup.outputs.ready
         with:
           node-version: 22
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         if: steps.setup.outputs.ready
         with:
           name: nervedeck-browser-companion
