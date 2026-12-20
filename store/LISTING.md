@@ -12,7 +12,7 @@ listing.
   windows, zoom, bookmarks and history, without keyboard shortcuts.
 - **Category:** *Productivity → Tools* (*Tools* in the older form)
 - **Language:** English
-- **Homepage:** https://nervedeck.harshalkudale.com
+- **Homepage:** https://github.com/NerveDeck/nervedeck
 - **Support:** https://github.com/NerveDeck/nervedeck-browser-companion/issues
 - **Privacy policy:** https://github.com/NerveDeck/nervedeck-browser-companion/blob/master/PRIVACY.md
 

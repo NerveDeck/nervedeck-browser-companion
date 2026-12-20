@@ -1,7 +1,7 @@
 # NerveDeck Browser Companion
 
 A small extension for Chrome, Edge, Brave and other Chromium browsers, and for Firefox and Zen. It
-lets the [NerveDeck](https://nervedeck.harshalkudale.com) `browser-plugin` control the browser through
+lets the [NerveDeck](https://github.com/NerveDeck/nervedeck) `browser-plugin` control the browser through
 its real extension APIs, instead of focusing the window and sending keyboard shortcuts.
 
 Open NerveDeck, add a Browser Controls action and pick your browser from **Browser**: the list shows
@@ -48,3 +48,9 @@ It collects nothing and connects to nothing but NerveDeck on your own computer: 
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). This is one of the
 [NerveDeck companions](https://github.com/NerveDeck/nervedeck-companion).
+
+## License
+
+GNU AGPL 3.0 or later, see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) (versions released before were MIT).
+Contributions go under the [CLA](https://github.com/NerveDeck/.github/blob/master/CLA.md). "NerveDeck" is a
+trademark, see [TRADEMARKS](https://github.com/NerveDeck/.github/blob/master/TRADEMARKS.md).

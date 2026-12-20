@@ -11,5 +11,5 @@ The NerveDeck Browser Companion:
   it loading and send Custom Keybind key events to it.
 - **stores only** a random id for your browser profile and, if you set one, the port.
 
-For NerveDeck itself see the [NerveDeck privacy policy](https://nervedeck.harshalkudale.com/legal/privacy).
-Questions: support@harshalkudale.com.
+For NerveDeck itself see the [NerveDeck privacy policy](https://github.com/NerveDeck/nervedeck/blob/master/app/src/legal/privacy.md).
+Questions: open an issue at https://github.com/NerveDeck/nervedeck-browser-companion/issues.
