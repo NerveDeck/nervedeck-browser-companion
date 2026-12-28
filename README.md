@@ -1,5 +1,13 @@
 # NerveDeck Browser Companion
 
+[![CI](https://github.com/NerveDeck/nervedeck-browser-companion/actions/workflows/ci.yml/badge.svg)](https://github.com/NerveDeck/nervedeck-browser-companion/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/NerveDeck/nervedeck-browser-companion?display_name=tag)](https://github.com/NerveDeck/nervedeck-browser-companion/releases)
+[![Downloads](https://img.shields.io/github/downloads/NerveDeck/nervedeck-browser-companion/total)](https://github.com/NerveDeck/nervedeck-browser-companion/releases)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/NerveDeck/nervedeck-browser-companion?style=flat)](https://github.com/NerveDeck/nervedeck-browser-companion/stargazers)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
+
 A small extension for Chrome, Edge, Brave and other Chromium browsers, and for Firefox and Zen. It
 lets the [NerveDeck](https://github.com/NerveDeck/nervedeck) `browser-plugin` control the browser through
 its real extension APIs, instead of focusing the window and sending keyboard shortcuts.
@@ -48,13 +56,6 @@ It collects nothing and connects to nothing but NerveDeck on your own computer: 
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). This is one of the
 [NerveDeck companions](https://github.com/NerveDeck/nervedeck-companion).
-
-## Support
-
-If NerveDeck helps you, you can buy me a coffee on Ko-fi or sponsor the work on GitHub.
-
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
-[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
 
 ## License
 
